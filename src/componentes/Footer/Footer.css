@@ -1,0 +1,45 @@
+footer {
+    background-color: #6278F7;
+
+    padding: 40px 0;
+    text-align: center;
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+    gap: 256px;
+}
+
+.socialLogo {
+    display: flex;
+    justify-content: center;
+    gap: 32px; /* Espaço entre os ícones */
+    margin-bottom: 20px;
+}
+
+.socialLogo img {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.socialLogo img:hover {
+    transform: scale(1.1); /* Efeito de zoom ao passar o mouse */
+}
+
+.logo {
+    margin: 20px 0;
+}
+
+.logo img {
+    width: 150px; /* Ajuste conforme o tamanho da sua logo */
+    height: auto;
+}
+
+.texto h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0px 0 0;
+}
